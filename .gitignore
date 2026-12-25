@@ -1,0 +1,38 @@
+# build
+/out/
+/build/
+*.zip
+*.pdb
+*.exe
+*.obj
+*.o
+__pycache__/
+
+# recompiled code, derived from the game
+/generated/
+
+# user's own game files
+/assets/
+*.iso
+*.xbe
+
+# mods, made from other games' files
+/mods/
+*.bgv
+*.hwd
+*.lwd
+
+# runtime files
+settings.toml
+/logs/
+*.log
+/hdd/
+/CrashDumps/
+
+# editors
+.vs/
+.vscode/
+.idea/
+
+# Local temporary folder
+.local
